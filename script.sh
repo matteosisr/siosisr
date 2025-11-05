@@ -16,4 +16,8 @@ else
 	echo "Only root may add a user to the system"
 	exit 2
 fi
-Modification conflictuelle
+<<<<<<< HEAD
+Nouvelle fonctionnalité
+=======
+Nouvelle fonctionnalité
+>>>>>>> fix5
